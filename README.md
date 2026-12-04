@@ -10,7 +10,7 @@
 
 **Инструменты:** Python, Pandas, Matplotlib, Seaborn, Phik, Jupyter Notebook.
 
-[Перейти к проекту](./Анализ%20рынка%20общественного%20питания%20Москвы/)
+[Перейти к проекту](https://github.com/KinderYarogon/Yandex-Practicum-Projects/tree/main/Анализ%20рынка%20общественного%20питания%20Москвы/)
 
 ### 2. Проверка гипотез и анализ A/B-теста
 
@@ -18,4 +18,4 @@
 
 **Инструменты:** Python, Pandas, Matplotlib, SciPy, Statsmodels, Jupyter Notebook.
 
-[Перейти к проекту](./Проверка%20гипотез%20и%20анализ%20A-B-%D1%82%D0%B5%D1%81%D1%82%D0%B0/)
+[Перейти к проекту](https://github.com/KinderYarogon/Yandex-Practicum-Projects/tree/main/Проверка%20гипотез%20и%20анализ%20A-B-теста/)
